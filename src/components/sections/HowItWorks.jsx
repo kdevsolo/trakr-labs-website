@@ -88,7 +88,7 @@ function Step({ n, icon: Icon, title, desc, children }) {
 
 function ScriptSnippet() {
   const [copied, setCopied] = useState(false)
-  const snippet = '<script src="https://cdn.trakr.io/w.js" data-key="lk_live_592"></script>'
+  const snippet = '<script src="https://cdn.trakrlabs.com/w.js" data-key="lk_live_592"></script>'
 
   const copy = () => {
     navigator.clipboard?.writeText(snippet)
