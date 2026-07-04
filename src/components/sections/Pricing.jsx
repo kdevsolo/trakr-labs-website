@@ -1,5 +1,5 @@
 import { motion } from 'motion/react'
-import { Check } from 'lucide-react'
+import { Check, X } from 'lucide-react'
 import SectionHeading from '../ui/SectionHeading'
 import DotGridOverlay from '../ui/DotGridOverlay'
 import { fadeUp, stagger, viewportOnce } from '../../lib/motion'
@@ -13,7 +13,7 @@ export default function Pricing() {
         <SectionHeading
           eyebrow="Pricing"
           title="Simple, transparent pricing"
-          subtitle="Start free and upgrade when you need AI triage, integrations, and more."
+          subtitle="Start free with crash reporting and feedback. Upgrade for unlimited scale, team roles, and org-wide AI insights."
         />
 
         <motion.div
@@ -55,17 +55,28 @@ export default function Pricing() {
 
                 <ul className="mt-6 flex-1 space-y-3">
                   {tier.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2.5 text-sm text-gray-700">
-                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-50 text-accent-600">
-                        <Check size={12} />
+                    <li
+                      key={f.text}
+                      className={`flex items-start gap-2.5 text-sm ${
+                        f.included ? 'text-gray-700' : 'text-gray-400 line-through'
+                      }`}
+                    >
+                      <span
+                        className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
+                          f.included
+                            ? 'bg-accent-50 text-accent-600'
+                            : 'bg-gray-100 text-gray-400'
+                        }`}
+                      >
+                        {f.included ? <Check size={12} /> : <X size={12} />}
                       </span>
-                      {f}
+                      {f.text}
                     </li>
                   ))}
                 </ul>
 
                 <a
-                  href={GET_STARTED_URL}
+                  href={`${GET_STARTED_URL}?plan=${tier.name}`}
                   className={`mt-8 flex w-full items-center justify-center rounded-xl px-6 py-3 text-sm font-semibold transition-colors active:scale-[0.98] ${
                     tier.highlighted
                       ? 'bg-brand-600 text-white shadow-sm hover:bg-brand-700'

@@ -52,7 +52,11 @@ export default function Navbar() {
             Sign in
           </a>
           <a
-            href={GET_STARTED_URL}
+            // href={}
+            onClick={() => {
+              // error here
+              throw new Error('Not implemented')
+            }}
             className="group inline-flex items-center gap-1.5 rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-brand-700"
           >
             Get started

@@ -12,13 +12,13 @@ export default function Layout() {
       <Navbar />
       <Outlet />
       <Footer />
-      <script
-  src="https://trakr-labs-widget.vercel.app/trakr-widget.js"
-  data-project-key="cppib-bf2c3282e82e2426cf0943b1bca143343b2757e630ae54b829e0a667218b2f72"
-  data-widget-secret="whsec_kBUOtgs2yUX5UYrtHhCnEx5rKIUMAYORYSPCqMbnpN0"
-  data-api-url="https://trakrapi-production.up.railway.app"
+      {/* <script
+  src="http://localhost:5173/trakr-widget.js"
+  data-project-key="trakr-3b0081f9a46c8a307cc7d4656e61204b37ed0364a44e62f92eb4aa7c932695b3"
+  data-widget-secret="whsec_sKdzR5RMNtS3XTI27SIJJAhnYirDgbAe4mN2ZvBv4rk"
+  data-api-url="http://localhost:3001"
   async
-></script>
+></script> */}
     </>
   )
 }

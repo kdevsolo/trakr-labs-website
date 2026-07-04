@@ -1,8 +1,9 @@
 import { motion } from 'motion/react'
-import { Sparkles, Video, Camera, Bot, CircleDot, ArrowRight, LayoutDashboard, Brain } from 'lucide-react'
+import { Sparkles, Video, Camera, Bot, CircleDot, ArrowRight, LayoutDashboard, Brain, Users } from 'lucide-react'
 import { fadeUp, stagger, viewportOnce } from '../../lib/motion'
 import AuthButtons from '../ui/AuthButtons'
 import DotGridOverlay from '../ui/DotGridOverlay'
+import VisitorCount from '../ui/VisitorCount'
 
 const featureTabs = [
   { label: 'Capture', icon: Video, color: 'text-brand-600', bg: 'bg-brand-50' },
@@ -60,6 +61,7 @@ export default function Hero() {
             </span>
             <span>No credit card required</span>
             <span>2-minute setup</span>
+            <VisitorCount icon={Users} iconClassName="text-brand-600" />
           </motion.div>
 
           <motion.div
