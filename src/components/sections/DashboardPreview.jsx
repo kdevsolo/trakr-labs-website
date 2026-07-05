@@ -26,7 +26,11 @@ export default function DashboardPreview() {
 
           <div className="relative overflow-hidden rounded-3xl border border-gray-200 bg-[#f8fafc] shadow-lg ring-glow">
             <DotGridOverlay mask="wide" opacity="opacity-25" />
-            <div className="pointer-events-none relative h-[420px] sm:h-[480px] lg:h-[560px]">
+          <div
+            className="pointer-events-none relative h-[420px] sm:h-[480px] lg:h-[560px]"
+            role="img"
+            aria-label="Trakr dashboard showing AI-powered feedback triage workspace with issue list and assignment controls"
+          >
               <DashboardMockup />
             </div>
           </div>

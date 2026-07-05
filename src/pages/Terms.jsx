@@ -1,6 +1,13 @@
+import SeoHead from '../components/seo/SeoHead'
+import { seoPages } from '../data/seoPages'
+
 export default function Terms() {
+  const seo = seoPages.terms
+
   return (
-    <main className="relative px-4 py-24 pt-32">
+    <>
+      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
+      <main className="relative px-4 py-24 pt-32">
       <div className="mx-auto max-w-3xl">
         <header className="mb-12">
           <h1 className="font-display text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -267,5 +274,6 @@ export default function Terms() {
         </article>
       </div>
     </main>
+    </>
   )
 }

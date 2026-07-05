@@ -13,10 +13,38 @@ export const faqs = [
   },
   {
     q: 'Is there a free plan?',
-    a: 'Yes. Our Free plan covers a project and up to 100 reports a month so you can try contextual feedback with no commitment. Upgrade to Pro any time for AI triage and integrations.',
+    a: 'Yes. The Free plan includes one project, auto crash reporting (100 events/mo), unlimited feedback submissions, and 5 AI fix suggestions per month — no credit card required.',
   },
   {
     q: 'Can I integrate this with Jira or Linear?',
-    a: 'Yes — integrations with tools like Jira and Linear let triaged feedback flow straight into your existing workflow.',
+    a: 'Integrations with tools like Jira and Linear are on our roadmap so triaged feedback can flow into your existing workflow. GitHub repo linking is available today on Free and Pro plans.',
+  },
+  {
+    q: 'How long does setup take?',
+    a: 'Most teams are live in about 2 minutes: create a project in the dashboard, copy your access key, and paste the script tag into your app.',
+  },
+  {
+    q: 'Which frameworks does Trakr support?',
+    a: 'Trakr works with any website that can load a script tag — React, Vue, Angular, Next.js, plain HTML, and more. There is no framework-specific SDK required.',
+  },
+  {
+    q: 'How is Trakr different from email or chat feedback?',
+    a: 'Email and chat lose context. Trakr captures screen recordings, screenshots, console logs, network calls, and device info automatically so your team gets reproducible bug reports instead of vague descriptions.',
+  },
+  {
+    q: 'What data does Trakr collect?',
+    a: 'Trakr collects the feedback your users submit — recordings, screenshots, and technical context you configure — plus account data needed to operate the service. See our Privacy Policy for full details. A DPA is available at signup.',
+  },
+  {
+    q: 'What are the limits on the Free plan?',
+    a: 'Free includes 1 project, 1 linked GitHub repo, 100 crash events per month, unlimited feedback submissions, 1 workspace member, and 5 AI fix suggestions per month.',
+  },
+  {
+    q: 'How much does Trakr Pro cost?',
+    a: 'Pro is $20 per month per organization. It adds unlimited projects, unlimited crash reporting, unlimited team members with roles, custom widget branding, 100 AI fix suggestions per month, and org-wide AI insights.',
+  },
+  {
+    q: 'Does Trakr include crash reporting?',
+    a: 'Yes. Automatic crash event capture is included on both Free (100 events/mo) and Pro (unlimited). Crash reports appear alongside user feedback in your Trakr dashboard.',
   },
 ]

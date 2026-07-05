@@ -27,7 +27,7 @@ export const pricing = [
       { text: 'Unlimited crash event reporting', included: true },
       { text: 'Unlimited feedback + custom widget branding', included: true },
       { text: 'Unlimited team members with roles (admin, dev, viewer)', included: true },
-      { text: 'Unlimited AI fix suggestions', included: true },
+      { text: '100 AI fix suggestions / mo', included: true },
       { text: 'Org-wide AI insights', included: true },
     ],
     cta: 'Get started',

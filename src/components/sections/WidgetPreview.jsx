@@ -61,6 +61,8 @@ export default function WidgetPreview() {
               viewport={{ once: true }}
               transition={{ delay: 0.25, duration: 0.6 }}
               className="relative"
+              role="img"
+              aria-label="Trakr in-app feedback widget with screen recording and screenshot bug report options"
             >
               <FeedbackWidget />
             </motion.div>

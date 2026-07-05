@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="relative border-t border-gray-200 bg-white px-4 py-14">
       <div className="mx-auto max-w-6xl">
-        <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_repeat(4,1fr)]">
           <div>
             <Link to="/" aria-label="Trakr home">
               <Logo />

@@ -33,13 +33,22 @@ export default function Navbar() {
 
         <ul className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-1 md:flex">
           {navLinks.map((l) => (
-            <li key={l.href}>
-              <a
-                href={l.href}
-                className="rounded-lg px-3 py-2 text-sm text-gray-600 transition-colors hover:text-gray-900"
-              >
-                {l.label}
-              </a>
+            <li key={l.label}>
+              {'to' in l ? (
+                <Link
+                  to={l.to}
+                  className="rounded-lg px-3 py-2 text-sm text-gray-600 transition-colors hover:text-gray-900"
+                >
+                  {l.label}
+                </Link>
+              ) : (
+                <a
+                  href={l.href}
+                  className="rounded-lg px-3 py-2 text-sm text-gray-600 transition-colors hover:text-gray-900"
+                >
+                  {l.label}
+                </a>
+              )}
             </li>
           ))}
         </ul>
@@ -83,14 +92,24 @@ export default function Navbar() {
           >
             <ul className="flex flex-col">
               {navLinks.map((l) => (
-                <li key={l.href}>
-                  <a
-                    href={l.href}
-                    onClick={() => setOpen(false)}
-                    className="block rounded-xl px-4 py-3 text-sm text-gray-700 transition-colors hover:bg-gray-50"
-                  >
-                    {l.label}
-                  </a>
+                <li key={l.label}>
+                  {'to' in l ? (
+                    <Link
+                      to={l.to}
+                      onClick={() => setOpen(false)}
+                      className="block rounded-xl px-4 py-3 text-sm text-gray-700 transition-colors hover:bg-gray-50"
+                    >
+                      {l.label}
+                    </Link>
+                  ) : (
+                    <a
+                      href={l.href}
+                      onClick={() => setOpen(false)}
+                      className="block rounded-xl px-4 py-3 text-sm text-gray-700 transition-colors hover:bg-gray-50"
+                    >
+                      {l.label}
+                    </a>
+                  )}
                 </li>
               ))}
               <li className="mt-2 border-t border-gray-100 pt-2">
