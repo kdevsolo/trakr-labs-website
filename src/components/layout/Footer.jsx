@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import Logo from '../ui/Logo'
 import { footerCols } from '../../data/nav'
+import VisitorCount from '../path/to/VisitorCount';
 
 export default function Footer() {
   return (
