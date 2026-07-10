@@ -18,8 +18,8 @@ export default function PricingPage() {
             Simple pricing for teams of every size
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-base text-gray-600">
-            Start free with crash reporting and unlimited feedback submissions. Upgrade to Pro when
-            you need scale, roles, and org-wide AI insights.
+            Start free with crash reporting and unlimited feedback submissions. Upgrade to Pro at
+            $25/mo or Power at $45/mo when you need scale, team roles, and org-wide AI insights.
           </p>
         </section>
         <Pricing />

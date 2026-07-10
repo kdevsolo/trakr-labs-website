@@ -9,7 +9,6 @@ import DashboardPreview from '../components/sections/DashboardPreview'
 import Insights from '../components/sections/Insights'
 import WidgetPreview from '../components/sections/WidgetPreview'
 import HowItWorks from '../components/sections/HowItWorks'
-import Pricing from '../components/sections/Pricing'
 import FreePlanPromo from '../components/sections/FreePlanPromo'
 import Security from '../components/sections/Security'
 import CTA from '../components/sections/CTA'
@@ -33,7 +32,6 @@ export default function HomePage() {
         <Insights />
         <WidgetPreview />
         <HowItWorks />
-        <Pricing />
         <Security />
         <CTA />
         <FAQ />

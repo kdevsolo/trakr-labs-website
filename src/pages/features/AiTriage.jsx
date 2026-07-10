@@ -25,9 +25,9 @@ export default function AiTriage() {
 
         <ContentSection title="Available on every plan">
           <p>
-            The Free plan includes 5 AI fix suggestions per month. Pro includes 100 AI fix
-            suggestions per month plus org-wide AI insights for teams that need deeper analytics
-            across projects.
+            The Free plan includes 5 AI fix suggestions per month. Pro includes 120 AI fix
+            suggestions per month plus org-wide AI insights. Power includes 300 AI fix suggestions
+            per month for teams with high feedback volume.
           </p>
         </ContentSection>
 

@@ -8,7 +8,7 @@
 - Category: In-app feedback widget, bug reporting, AI triage, crash reporting
 - Website: https://www.trakrlabs.com
 - App: https://app.trakrlabs.com
-- Pricing: Free (1 project, 100 crash events/mo, unlimited feedback submissions), Pro ($20/mo per org)
+- Pricing: Free (1 project, 100 crash events/mo, unlimited feedback submissions), Pro ($25/mo per org), Power ($45/mo per org)
 - Setup: Single script tag, works with any web stack (React, Vue, Angular, plain HTML)
 
 ## Key features

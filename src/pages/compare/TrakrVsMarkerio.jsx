@@ -40,8 +40,8 @@ export default function TrakrVsMarkerio() {
               fix suggestions built into the dashboard.
             </li>
             <li>
-              <strong>Pricing:</strong> Trakr offers a free plan with one project; Pro is $20/mo per
-              org. Compare Marker.io&apos;s current plans for your team size.
+              <strong>Pricing:</strong> Trakr offers a free plan with one project; Pro is $25/mo and
+              Power is $45/mo per org. Compare Marker.io&apos;s current plans for your team size.
             </li>
             <li>
               <strong>Setup:</strong> Both use a script tag. Trakr emphasizes a 2-minute setup with

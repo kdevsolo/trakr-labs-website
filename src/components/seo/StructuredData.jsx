@@ -30,8 +30,7 @@ function buildWebSiteSchema() {
 }
 
 function buildSoftwareApplicationSchema() {
-  const freePlan = pricing.find((tier) => tier.name === 'Free')
-  const proPlan = pricing.find((tier) => tier.name === 'Pro')
+  const paidPlans = pricing.filter((tier) => tier.price !== '$0')
 
   return {
     '@context': 'https://schema.org',
@@ -44,20 +43,20 @@ function buildSoftwareApplicationSchema() {
     offers: [
       {
         '@type': 'Offer',
-        name: freePlan.name,
+        name: pricing[0].name,
         price: '0',
         priceCurrency: 'USD',
-        description: freePlan.description,
+        description: pricing[0].description,
         url: GET_STARTED_URL,
       },
-      {
+      ...paidPlans.map((tier) => ({
         '@type': 'Offer',
-        name: proPlan.name,
-        price: '20',
+        name: tier.name,
+        price: tier.price.replace('$', ''),
         priceCurrency: 'USD',
-        description: proPlan.description,
+        description: tier.description,
         url: GET_STARTED_URL,
-      },
+      })),
     ],
     featureList: [
       'In-app screen recording',

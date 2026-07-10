@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { motion } from 'motion/react'
 import { ArrowRight, Check, Gift } from 'lucide-react'
 import Reveal from '../ui/Reveal'
@@ -44,7 +45,7 @@ export default function FreePlanPromo() {
             ))}
           </motion.ul>
 
-          <motion.div variants={fadeUp} className="mt-8">
+          <motion.div variants={fadeUp} className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href={`${GET_STARTED_URL}?plan=${freeTier.name}`}
               className="group inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-700 active:scale-[0.98]"
@@ -52,6 +53,12 @@ export default function FreePlanPromo() {
               Start with Free
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
             </a>
+            <Link
+              to="/pricing"
+              className="text-sm font-medium text-brand-600 transition-colors hover:text-brand-700"
+            >
+              View all plans
+            </Link>
           </motion.div>
         </motion.div>
 

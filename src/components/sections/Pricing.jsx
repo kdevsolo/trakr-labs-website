@@ -9,11 +9,11 @@ import { GET_STARTED_URL } from '../../config/site'
 export default function Pricing() {
   return (
     <section id="pricing" className="relative px-4 py-24">
-      <div className="mx-auto max-w-4xl">
+      <div className="mx-auto max-w-6xl">
         <SectionHeading
           eyebrow="Pricing"
           title="Simple, transparent pricing"
-          subtitle="Start free with crash reporting and feedback. Upgrade for unlimited scale, team roles, and org-wide AI insights."
+          subtitle="Start free with crash reporting and feedback. Upgrade to Pro or Power for unlimited scale, team roles, and org-wide AI insights."
         />
 
         <motion.div
@@ -21,7 +21,7 @@ export default function Pricing() {
           initial="hidden"
           whileInView="show"
           viewport={viewportOnce}
-          className="mt-14 grid items-stretch gap-6 pt-3 sm:grid-cols-2"
+          className="mt-14 grid items-stretch gap-6 pt-3 sm:grid-cols-2 lg:grid-cols-3"
         >
           {pricing.map((tier) => (
             <motion.div

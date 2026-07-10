@@ -30,10 +30,11 @@ export default function Startups() {
           </p>
         </ContentSection>
 
-        <ContentSection title="Grow into Pro when ready">
+        <ContentSection title="Grow into Pro or Power when ready">
           <p>
-            When your team expands, Pro at $20/mo per organization adds unlimited projects, team
-            roles, custom widget branding, and org-wide AI insights.
+            When your team expands, Pro at $25/mo per organization adds unlimited projects, team
+            roles, custom widget branding, and org-wide AI insights. Power at $45/mo adds 300 AI
+            fix suggestions per month for high-volume teams.
           </p>
         </ContentSection>
       </ContentPage>

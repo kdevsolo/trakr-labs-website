@@ -21,7 +21,7 @@ export const seoPages = {
   pricing: {
     title: 'Pricing — Trakr Contextual Feedback',
     description:
-      'Free plan with crash reporting and unlimited feedback submissions. Pro at $20/mo per org for teams, roles, and org-wide AI insights.',
+      'Free plan with crash reporting and unlimited feedback submissions. Pro at $25/mo and Power at $45/mo per org for teams, roles, and org-wide AI insights.',
     path: '/pricing',
   },
   about: {
@@ -63,7 +63,7 @@ export const seoPages = {
   githubIntegration: {
     title: 'GitHub Bug Reporting Integration — Trakr',
     description:
-      'Link GitHub repos to Trakr projects and route triaged feedback into your development workflow. Available on Free and Pro plans.',
+      'Link GitHub repos to Trakr projects and route triaged feedback into your development workflow. Unlimited GitHub PR creation on Pro and Power plans.',
     path: '/integrations/github',
   },
   vsMarkerio: {

@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: 'Can I integrate this with Jira or Linear?',
-    a: 'Integrations with tools like Jira and Linear are on our roadmap so triaged feedback can flow into your existing workflow. GitHub repo linking is available today on Free and Pro plans.',
+    a: 'Integrations with tools like Jira and Linear are on our roadmap so triaged feedback can flow into your existing workflow. GitHub repo linking is available on all plans; unlimited GitHub PR creation is available on Pro and Power.',
   },
   {
     q: 'How long does setup take?',
@@ -37,11 +37,15 @@ export const faqs = [
   },
   {
     q: 'What are the limits on the Free plan?',
-    a: 'Free includes 1 project, 1 linked GitHub repo, 100 crash events per month, unlimited feedback submissions, 1 workspace member, and 5 AI fix suggestions per month.',
+    a: 'Free includes 1 project, 1 linked GitHub repo, 100 crash events per month, unlimited feedback submissions, 1 workspace member, 5 AI fix suggestions per month, and no GitHub PR creation.',
   },
   {
     q: 'How much does Trakr Pro cost?',
-    a: 'Pro is $20 per month per organization. It adds unlimited projects, unlimited crash reporting, unlimited team members with roles, custom widget branding, 100 AI fix suggestions per month, and org-wide AI insights.',
+    a: 'Pro is $25 per month per organization. It adds unlimited projects, unlimited crash reporting, unlimited team members with roles, custom widget branding, 120 AI fix suggestions per month, org-wide AI insights, unlimited GitHub PR creation, and unlimited 1-on-1 support & integration help.',
+  },
+  {
+    q: 'What is the Power plan?',
+    a: 'Power is $45 per month per organization. It includes everything in Pro with 300 AI fix suggestions per month — ideal for teams with high feedback volume that need maximum AI capacity and hands-on support.',
   },
   {
     q: 'Does Trakr include crash reporting?',

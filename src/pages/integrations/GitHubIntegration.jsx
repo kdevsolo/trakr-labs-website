@@ -17,9 +17,9 @@ export default function GitHubIntegration() {
       >
         <ContentSection title="Available today">
           <p>
-            Link GitHub repos to Trakr projects on both Free and Pro plans. The Free plan supports
-            one linked repo; Pro supports multiple repos per project for teams managing several
-            codebases.
+            Link GitHub repos to Trakr projects on all plans. The Free plan supports one linked
+            repo; Pro and Power support multiple repos per project. Unlimited GitHub PR creation is
+            available on Pro and Power plans.
           </p>
         </ContentSection>
 
