@@ -1,6 +1,4 @@
-import SeoHead from '../components/seo/SeoHead'
 import { HomeStructuredData } from '../components/seo/StructuredData'
-import { seoPages } from '../data/seoPages'
 import Hero from '../components/sections/Hero'
 import Marquee from '../components/sections/Marquee'
 import Features from '../components/sections/Features'
@@ -16,11 +14,8 @@ import FAQ from '../components/sections/FAQ'
 import Creator from '../components/sections/Creator'
 
 export default function HomePage() {
-  const seo = seoPages.home
-
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <HomeStructuredData />
       <main>
         <Hero />

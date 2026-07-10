@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import SeoHead from '../../components/seo/SeoHead'
 import { ArticleStructuredData } from '../../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../../components/layout/ContentPage'
 import { seoPages } from '../../data/seoPages'
@@ -9,11 +8,10 @@ export default function TrakrVsMarkerio() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Compare"
-        title="Trakr vs Marker.io"
+        title={seo.heading}
         lead="Both Trakr and Marker.io offer in-app feedback and bug reporting with screen capture. Here is how they compare for SaaS teams evaluating contextual feedback tools."
         cta={false}
       >

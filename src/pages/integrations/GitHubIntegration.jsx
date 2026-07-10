@@ -1,4 +1,3 @@
-import SeoHead from '../../components/seo/SeoHead'
 import { ArticleStructuredData } from '../../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../../components/layout/ContentPage'
 import { seoPages } from '../../data/seoPages'
@@ -8,11 +7,10 @@ export default function GitHubIntegration() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Integration"
-        title="GitHub bug reporting integration"
+        title={seo.heading}
         lead="Trakr connects your feedback workflow to GitHub by linking repositories to projects — so triaged bug reports stay tied to the code your team ships."
       >
         <ContentSection title="Available today">

@@ -1,4 +1,3 @@
-import SeoHead from '../components/seo/SeoHead'
 import { seoPages } from '../data/seoPages'
 
 export default function Terms() {
@@ -6,12 +5,11 @@ export default function Terms() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <main className="relative px-4 py-24 pt-32">
       <div className="mx-auto max-w-3xl">
         <header className="mb-12">
           <h1 className="font-display text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-            Trakr Labs Terms of Service
+            {seo.heading}
           </h1>
           <p className="mt-3 text-sm text-gray-500">
             <span className="font-medium text-gray-600">Last Updated:</span> June 2026

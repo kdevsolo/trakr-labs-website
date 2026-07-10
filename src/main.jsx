@@ -14,5 +14,3 @@ createRoot(document.getElementById('root')).render(
     </HelmetProvider>
   </StrictMode>,
 )
-
-document.dispatchEvent(new Event('render-event'))

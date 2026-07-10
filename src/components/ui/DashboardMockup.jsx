@@ -32,7 +32,7 @@ export default function DashboardMockup() {
               <span className="material-symbols-outlined text-lg">bug_report</span>
             </div>
             <div>
-              <h1 className="text-lg font-bold text-[#3525cd]">Trakr Labs</h1>
+              <p className="text-lg font-bold text-[#3525cd]">Trakr Labs</p>
             </div>
           </div>
 

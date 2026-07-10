@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
 import Layout from './components/layout/Layout'
+import RenderSignal from './components/layout/RenderSignal'
 import HomePage from './pages/HomePage'
 import Privacy from './pages/Privacy'
 import Terms from './pages/Terms'
@@ -35,6 +36,7 @@ export default function App() {
           <Route path="terms" element={<Terms />} />
         </Route>
       </Routes>
+      <RenderSignal />
       <Analytics />
     </>
   )

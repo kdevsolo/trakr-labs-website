@@ -36,6 +36,9 @@ try {
   )
 
   console.log(`Prerendered ${renderedRoutes.length} routes`)
+} catch (error) {
+  console.error('Prerender failed:', error.message)
+  process.exit(1)
 } finally {
   await prerenderer.destroy()
 }

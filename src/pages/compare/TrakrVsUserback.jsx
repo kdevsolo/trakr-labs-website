@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import SeoHead from '../../components/seo/SeoHead'
 import { ArticleStructuredData } from '../../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../../components/layout/ContentPage'
 import { seoPages } from '../../data/seoPages'
@@ -9,11 +8,10 @@ export default function TrakrVsUserback() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Compare"
-        title="Trakr vs Userback"
+        title={seo.heading}
         lead="Trakr and Userback both provide in-app feedback widgets with screen capture. This comparison helps teams choose the right contextual feedback platform."
         cta={false}
       >

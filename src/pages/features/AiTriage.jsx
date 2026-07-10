@@ -1,4 +1,3 @@
-import SeoHead from '../../components/seo/SeoHead'
 import { ArticleStructuredData } from '../../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../../components/layout/ContentPage'
 import { seoPages } from '../../data/seoPages'
@@ -8,11 +7,10 @@ export default function AiTriage() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Feature"
-        title="AI-powered bug triage and feedback analysis"
+        title={seo.heading}
         lead="Trakr is an AI bug triage tool that automatically categorizes, prioritizes, and analyzes incoming feedback so your team focuses on what matters most."
       >
         <ContentSection title="What AI triage does in Trakr">

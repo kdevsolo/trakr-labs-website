@@ -1,4 +1,3 @@
-import SeoHead from '../../components/seo/SeoHead'
 import { ArticleStructuredData } from '../../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../../components/layout/ContentPage'
 import { seoPages } from '../../data/seoPages'
@@ -8,11 +7,10 @@ export default function CrashReporting() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Feature"
-        title="Web app crash reporting built in"
+        title={seo.heading}
         lead="Trakr is a contextual feedback platform that also captures automatic crash events for web applications — paired with user-submitted feedback in one dashboard."
       >
         <ContentSection title="Crash reporting on the Free plan">

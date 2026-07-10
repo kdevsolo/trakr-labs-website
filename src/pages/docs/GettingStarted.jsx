@@ -1,4 +1,3 @@
-import SeoHead from '../../components/seo/SeoHead'
 import { ArticleStructuredData } from '../../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../../components/layout/ContentPage'
 import { seoPages } from '../../data/seoPages'
@@ -9,11 +8,10 @@ export default function GettingStarted() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Documentation"
-        title="Getting started with Trakr"
+        title={seo.heading}
         lead="Trakr is a contextual feedback platform that lets users report bugs with screen recordings and screenshots directly inside your web app. This guide covers installation in about 2 minutes."
       >
         <ContentSection title="What you need">

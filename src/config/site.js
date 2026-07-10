@@ -19,9 +19,9 @@ export const CONTACT = {
 }
 
 export const SOCIAL = {
-  github: 'https://github.com/trakrlabs',
-  twitter: 'https://x.com/trakrlabs',
-  linkedin: 'https://linkedin.com/company/trakrlabs',
+  github: 'https://github.com/kdevsolo',
+  twitter: 'https://x.com/keshav__dev',
+  linkedin: 'https://www.linkedin.com/in/keshav--saini/',
 }
 
 // Embed URL for the product demo video (e.g. a YouTube/Vimeo embed link).

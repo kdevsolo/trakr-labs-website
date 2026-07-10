@@ -1,4 +1,3 @@
-import SeoHead from '../../components/seo/SeoHead'
 import { ArticleStructuredData } from '../../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../../components/layout/ContentPage'
 import { seoPages } from '../../data/seoPages'
@@ -8,11 +7,10 @@ export default function ScreenRecording() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Feature"
-        title="In-app screen recording for bug reports"
+        title={seo.heading}
         lead="Trakr is a contextual feedback tool that lets users record their screen directly inside your web app — no browser extension required. Teams get reproducible bug reports with full visual context."
       >
         <ContentSection title="Why in-app screen recording matters">

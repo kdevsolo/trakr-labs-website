@@ -1,4 +1,3 @@
-import SeoHead from '../../components/seo/SeoHead'
 import { ArticleStructuredData } from '../../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../../components/layout/ContentPage'
 import { seoPages } from '../../data/seoPages'
@@ -8,11 +7,10 @@ export default function Startups() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Use case"
-        title="Bug reporting built for startups and indie hackers"
+        title={seo.heading}
         lead="Trakr is a contextual feedback platform for startups that need to ship fast, learn from users, and keep bug reports actionable — with a generous free plan and 2-minute setup."
       >
         <ContentSection title="Why startups choose Trakr">

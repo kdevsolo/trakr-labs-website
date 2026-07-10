@@ -1,4 +1,3 @@
-import SeoHead from '../components/seo/SeoHead'
 import { ArticleStructuredData } from '../components/seo/StructuredData'
 import ContentPage, { ContentSection } from '../components/layout/ContentPage'
 import { seoPages } from '../data/seoPages'
@@ -9,11 +8,10 @@ export default function About() {
 
   return (
     <>
-      <SeoHead title={seo.title} description={seo.description} path={seo.path} />
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
         eyebrow="Company"
-        title={`About ${BRAND.company}`}
+        title={seo.heading}
         lead={`${BRAND.company} builds ${BRAND.name} — a contextual feedback platform that helps product teams capture, triage, and resolve user feedback without leaving their app.`}
       >
         <ContentSection title="Our mission">
