@@ -10,7 +10,7 @@ export default function Footer() {
           <div>
             <Link to="/" aria-label="Trakr home">
               <Logo />
-            </Link
+            </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-gray-500">
               Contextual feedback that works — capture, triage, and resolve
               without leaving your app.
