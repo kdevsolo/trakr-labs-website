@@ -14,16 +14,19 @@ function routeToOutputFile(route) {
   return path.join(staticDir, normalized, 'index.html')
 }
 
-const prerenderer = new Prerenderer({
-  staticDir,
-  renderer: new PuppeteerRenderer({
-    renderAfterDocumentEvent: 'render-event',
-    headless: true,
-    args: ['--no-sandbox', '--disable-setuid-sandbox'],
-  }),
-})
+function createPrerenderer(launchOptions) {
+  return new Prerenderer({
+    staticDir,
+    renderer: new PuppeteerRenderer({
+      renderAfterDocumentEvent: 'render-event',
+      headless: true,
+      args: ['--no-sandbox', '--disable-setuid-sandbox'],
+      ...launchOptions,
+    }),
+  })
+}
 
-try {
+async function renderWith(prerenderer) {
   await prerenderer.initialize()
   const renderedRoutes = await prerenderer.renderRoutes(PRERENDER_ROUTES)
 
@@ -35,9 +38,34 @@ try {
     }),
   )
 
-  console.log(`Prerendered ${renderedRoutes.length} routes`)
+  return renderedRoutes.length
+}
+
+let prerenderer = createPrerenderer()
+
+try {
+  let count
+  try {
+    count = await renderWith(prerenderer)
+  } catch (error) {
+    const isMissingChrome = /Could not find Chrome|Could not find browser/i.test(error.message)
+    if (!isMissingChrome) throw error
+
+    // Puppeteer's own downloaded Chrome isn't cached on this machine (e.g. a
+    // fresh clone, or `npm install` skipped the download step). Fall back to
+    // the system-installed Chrome/Chromium instead of failing the build.
+    console.warn('Bundled Chrome not found, falling back to system Chrome install...')
+    await prerenderer.destroy()
+    prerenderer = createPrerenderer({ launchOptions: { channel: 'chrome' } })
+    count = await renderWith(prerenderer)
+  }
+
+  console.log(`Prerendered ${count} routes`)
 } catch (error) {
   console.error('Prerender failed:', error.message)
+  console.error(
+    'Tip: run `npx puppeteer browsers install chrome` to download a local Chrome, or make sure Google Chrome is installed on this machine.',
+  )
   process.exit(1)
 } finally {
   await prerenderer.destroy()
