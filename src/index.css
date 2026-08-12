@@ -77,24 +77,54 @@ body {
   }
 
   .text-gradient {
-    background: linear-gradient(120deg, #111827 0%, #4f46e5 45%, #6366f1 65%, #0d9488 100%);
+    background: linear-gradient(120deg, #fafafa 0%, #b8b5ff 40%, #8b8cff 66%, #6ee7d8 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
   .glass {
-    background: #ffffff;
-    border: 1px solid #e5e7eb;
-    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    background: rgba(16, 18, 29, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 18px 42px -28px rgba(0, 0, 0, 0.75);
   }
 
   .glass-strong {
-    background: #ffffff;
-    border: 1px solid #e5e7eb;
+    background: rgba(12, 14, 22, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
     box-shadow:
-      0 4px 6px -1px rgba(0, 0, 0, 0.07),
-      0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      0 30px 60px -40px rgba(0, 0, 0, 0.82),
+      0 10px 26px -20px rgba(99, 102, 241, 0.3);
+  }
+
+  .surface-3d {
+    box-shadow:
+      0 28px 56px -34px rgba(0, 0, 0, 0.86),
+      0 12px 24px -18px rgba(99, 102, 241, 0.28);
+    transform: translateZ(0);
+    will-change: transform;
+  }
+
+  .studio-shell {
+    position: relative;
+    background:
+      radial-gradient(circle at 16% 10%, rgba(99, 102, 241, 0.2), transparent 28%),
+      radial-gradient(circle at 88% 18%, rgba(168, 85, 247, 0.18), transparent 31%),
+      radial-gradient(circle at 58% 70%, rgba(20, 184, 166, 0.12), transparent 34%),
+      #05060b;
+    color: #f5f5f7;
+  }
+
+  .studio-shell::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 30px 30px;
+    opacity: 0.2;
   }
 
   .ring-glow {
@@ -145,6 +175,14 @@ body {
 
 .animate-marquee {
   animation: marquee 32s linear infinite;
+}
+
+.animate-pulse-grid {
+  animation: pulse-grid 8s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float-slow 7s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

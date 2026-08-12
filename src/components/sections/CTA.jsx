@@ -1,4 +1,3 @@
-import { motion } from 'motion/react'
 import { Sparkles } from 'lucide-react'
 import Reveal from '../ui/Reveal'
 import AuthButtons from '../ui/AuthButtons'

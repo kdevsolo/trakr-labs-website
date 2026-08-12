@@ -1,7 +1,6 @@
 import { Helmet } from 'react-helmet-async'
-import { SITE_URL, SEO_DEFAULTS, BRAND, CONTACT, SOCIAL, GET_STARTED_URL } from '../../config/site'
+import { SITE_URL, SEO_DEFAULTS, BRAND, CONTACT, SOCIAL, PRIMARY_CTA_URL } from '../../config/site'
 import { faqs } from '../../data/faqs'
-import { pricing } from '../../data/pricing'
 
 function buildOrganizationSchema() {
   return {
@@ -29,43 +28,27 @@ function buildWebSiteSchema() {
   }
 }
 
-function buildSoftwareApplicationSchema() {
-  const paidPlans = pricing.filter((tier) => tier.price !== '$0')
-
+function buildProfessionalServiceSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: BRAND.name,
-    applicationCategory: 'DeveloperApplication',
-    operatingSystem: 'Web',
+    '@type': 'ProfessionalService',
+    name: BRAND.company,
     url: SITE_URL,
     description: SEO_DEFAULTS.description,
-    offers: [
-      {
-        '@type': 'Offer',
-        name: pricing[0].name,
-        price: '0',
-        priceCurrency: 'USD',
-        description: pricing[0].description,
-        url: GET_STARTED_URL,
-      },
-      ...paidPlans.map((tier) => ({
-        '@type': 'Offer',
-        name: tier.name,
-        price: tier.price.replace('$', ''),
-        priceCurrency: 'USD',
-        description: tier.description,
-        url: GET_STARTED_URL,
-      })),
+    areaServed: 'Worldwide',
+    serviceType: [
+      'AI-native software development',
+      'Custom AI agent systems',
+      'RAG implementation',
+      'AI workflow automation',
+      'LLMOps and reliability engineering',
     ],
-    featureList: [
-      'In-app screen recording',
-      'Screenshot bug reports',
-      'AI feedback triage',
-      'Crash reporting',
-      'GitHub integration',
-      'Kanban issue tracking',
-    ],
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'sales',
+      email: CONTACT.hello,
+      url: `${SITE_URL}${PRIMARY_CTA_URL}`,
+    },
   }
 }
 
@@ -110,7 +93,7 @@ export function HomeStructuredData() {
   const schemas = [
     buildOrganizationSchema(),
     buildWebSiteSchema(),
-    buildSoftwareApplicationSchema(),
+    buildProfessionalServiceSchema(),
     buildFaqSchema(),
   ]
 

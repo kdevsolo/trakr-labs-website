@@ -1,3 +1,4 @@
+/* global process */
 import { Redis } from '@upstash/redis'
 
 const VISITOR_KEY = 'trakr:visitors'

@@ -1,19 +1,22 @@
-// Central place to configure the live product / dashboard destinations.
-// Point these at your real auth + app URLs.
-export const APP_URL = 'https://app.trakrlabs.com'
-export const SIGN_IN_URL = `${APP_URL}/auth/login`
-export const GET_STARTED_URL = `${APP_URL}/auth/signup`
+export const PRIMARY_CTA_URL = '/contact'
+export const SECONDARY_CTA_URL = '/services'
+export const SIGN_IN_URL = '/contact'
+export const GET_STARTED_URL = '/contact'
+
+// Calendly link used for all "book a call" / "book a discovery call" style CTAs.
+export const CALENDLY_URL = 'https://calendly.com/skeshav162/first-discussion'
 
 export const SITE_URL = 'https://www.trakrlabs.com'
 
 export const SEO_DEFAULTS = {
-  title: 'Trakr — Contextual Feedback & In-App Bug Reporting',
+  title: 'Trakr Labs — AI-Native Software Development Agency',
   description:
-    'Capture in-app screen recordings and screenshots, triage feedback with AI, and resolve bugs faster. Free plan available — setup in 2 minutes with one script tag.',
+    'Trakr Labs is an AI-native software development agency that designs and ships production-grade AI products, agent systems, and workflow automation for modern teams.',
   ogImage: `${SITE_URL}/og-image.png`,
 }
 
 export const CONTACT = {
+  hello: 'hello@trakrlabs.com',
   privacy: 'privacy@trakrlabs.com',
   legal: 'legal@trakrlabs.com',
 }
@@ -29,7 +32,7 @@ export const SOCIAL = {
 export const DEMO_VIDEO_URL = ''
 
 export const BRAND = {
-  name: 'Trakr',
+  name: 'Trakr Labs',
   company: 'Trakr Labs',
 }
 

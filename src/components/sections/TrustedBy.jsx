@@ -1,38 +1,24 @@
-import { motion } from 'motion/react'
-import { fadeUp, stagger, viewportOnce } from '../../lib/motion'
 import { clients } from '../../data/clients'
 
 export default function TrustedBy() {
-  return (
-    <section className="relative border-y border-gray-100 px-4 py-12">
-      <div className="mx-auto max-w-6xl">
-        <motion.p
-          variants={fadeUp}
-          initial="hidden"
-          whileInView="show"
-          viewport={viewportOnce}
-          className="text-center text-xs font-semibold tracking-[0.2em] text-gray-500 uppercase"
-        >
-          Trusted by product teams at
-        </motion.p>
+  const loop = [...clients, ...clients]
 
-        <motion.div
-          variants={stagger(0.08)}
-          initial="hidden"
-          whileInView="show"
-          viewport={viewportOnce}
-          className="mt-8 flex flex-wrap items-center justify-center gap-x-10 gap-y-6 sm:gap-x-14"
-        >
-          {clients.map((c) => (
-            <motion.span
-              key={c.name}
-              variants={fadeUp}
-              className="font-display text-xl font-bold text-gray-400 grayscale transition-all duration-300 hover:text-gray-600 sm:text-2xl"
+  return (
+    <section id="trusted" className="relative border-y border-white/10 py-10">
+      <p className="text-center text-xs font-semibold tracking-[0.2em] text-zinc-400 uppercase">
+        Trusted by teams across fintech and social impact
+      </p>
+      <div className="relative mt-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]">
+        <div className="flex w-max animate-marquee items-center gap-14">
+          {loop.map((client, i) => (
+            <span
+              key={`${client.name}-${i}`}
+              className="font-display shrink-0 text-2xl font-bold tracking-tight text-zinc-500 transition-colors hover:text-zinc-200"
             >
-              {c.name}
-            </motion.span>
+              {client.name}
+            </span>
           ))}
-        </motion.div>
+        </div>
       </div>
     </section>
   )

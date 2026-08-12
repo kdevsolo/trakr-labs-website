@@ -1,36 +1,32 @@
 import { HomeStructuredData } from '../components/seo/StructuredData'
-import Hero from '../components/sections/Hero'
-import Marquee from '../components/sections/Marquee'
-import Features from '../components/sections/Features'
-import UseCases from '../components/sections/UseCases'
-import DashboardPreview from '../components/sections/DashboardPreview'
-import Insights from '../components/sections/Insights'
-import WidgetPreview from '../components/sections/WidgetPreview'
-import HowItWorks from '../components/sections/HowItWorks'
-import FreePlanPromo from '../components/sections/FreePlanPromo'
-import Security from '../components/sections/Security'
-import CTA from '../components/sections/CTA'
+import AgencyHero from '../components/sections/AgencyHero'
+import FeaturedWork from '../components/sections/FeaturedWork'
+import CTASlim from '../components/sections/CTASlim'
+import TrustedBy from '../components/sections/TrustedBy'
+import AgencyServices from '../components/sections/AgencyServices'
+import StudioManifesto from '../components/sections/StudioManifesto'
+import Testimonials from '../components/sections/Testimonials'
+import GlitchStatement from '../components/sections/GlitchStatement'
+import AgencyJournal from '../components/sections/AgencyJournal'
 import FAQ from '../components/sections/FAQ'
-import Creator from '../components/sections/Creator'
+import AgencyContact from '../components/sections/AgencyContact'
 
 export default function HomePage() {
   return (
     <>
       <HomeStructuredData />
-      <main>
-        <Hero />
-        <FreePlanPromo />
-        <Marquee />
-        <Features />
-        <UseCases />
-        <DashboardPreview />
-        <Insights />
-        <WidgetPreview />
-        <HowItWorks />
-        <Security />
-        <CTA />
+      <main className="studio-shell">
+        <AgencyHero />
+        <FeaturedWork />
+        <CTASlim />
+        <TrustedBy />
+        <AgencyServices />
+        <StudioManifesto />
+        <Testimonials />
+        <GlitchStatement />
+        <AgencyJournal />
         <FAQ />
-        <Creator />
+        <AgencyContact />
       </main>
     </>
   )

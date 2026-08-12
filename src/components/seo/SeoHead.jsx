@@ -34,7 +34,7 @@ export default function SeoHead({
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonicalUrl} />
       <meta property="og:image" content={SEO_DEFAULTS.ogImage} />
-      <meta property="og:image:alt" content={`${BRAND.name} — contextual in-app feedback and bug reporting`} />
+      <meta property="og:image:alt" content={`${BRAND.name} — AI-native software development agency`} />
       <meta property="og:type" content={ogType} />
       <meta property="og:site_name" content={BRAND.name} />
       <meta property="og:locale" content="en_US" />

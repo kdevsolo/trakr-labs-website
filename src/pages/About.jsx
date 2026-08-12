@@ -10,32 +10,30 @@ export default function About() {
     <>
       <ArticleStructuredData title={seo.title} description={seo.description} path={seo.path} />
       <ContentPage
-        eyebrow="Company"
+        eyebrow="Agency"
         title={seo.heading}
-        lead={`${BRAND.company} builds ${BRAND.name} — a contextual feedback platform that helps product teams capture, triage, and resolve user feedback without leaving their app.`}
+        lead={`${BRAND.company} is an AI-native software development agency that partners with teams to design and ship reliable AI products.`}
       >
         <ContentSection title="Our mission">
           <p>
-            Feedback should not live in scattered emails, Slack threads, or vague tickets. Trakr gives
-            users a way to report issues with screen recordings and full technical context, and
-            gives teams an AI-powered workspace to act on that feedback quickly.
+            AI should create practical outcomes, not experimental noise. We help product teams
+            identify the highest-value AI opportunities and convert them into software that
+            customers can trust in real workflows.
           </p>
         </ContentSection>
 
-        <ContentSection title="What we build">
+        <ContentSection title="What we deliver">
           <p>
-            Trakr is an embeddable in-app feedback widget paired with a dashboard for triage,
-            assignment, and resolution. It includes crash reporting, GitHub integration, and
-            built-in Kanban-style issue tracking — designed for startups, product teams, QA, and
-            agencies shipping web applications.
+            Our agency delivers AI-native web products, internal copilots, RAG systems, and
+            workflow automation. Each engagement combines product design, engineering execution,
+            and LLMOps practices for quality, observability, and scale.
           </p>
         </ContentSection>
 
         <ContentSection title="Where we are">
           <p>
-            We are proudly building from India, for the world. Trakr Labs is governed under the laws
-            of India, with a privacy-first approach including a Data Processing Agreement available
-            at signup.
+            We are proudly building from India for global teams. We collaborate remotely across
+            time zones and structure delivery around transparent milestones and weekly demos.
           </p>
         </ContentSection>
 
