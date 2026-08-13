@@ -62,11 +62,16 @@ try {
 
   console.log(`Prerendered ${count} routes`)
 } catch (error) {
-  console.error('Prerender failed:', error.message)
-  console.error(
-    'Tip: run `npx puppeteer browsers install chrome` to download a local Chrome, or make sure Google Chrome is installed on this machine.',
+  // Prerendering is a progressive SEO enhancement, not a hard requirement: the
+  // Vite build already produced a working client-rendered dist/index.html, and
+  // vercel.json rewrites every route to it. If Chrome is unavailable in this
+  // environment (e.g. a build-cache restore skipped puppeteer's postinstall
+  // download, and there's no system Chrome either), skip prerendering instead
+  // of failing the whole deployment.
+  console.warn('Prerender skipped:', error.message)
+  console.warn(
+    'Tip: run `npx puppeteer browsers install chrome` to download a local Chrome, or make sure Google Chrome is installed on this machine. Falling back to plain client-rendered output for this build.',
   )
-  process.exit(1)
 } finally {
   await prerenderer.destroy()
 }

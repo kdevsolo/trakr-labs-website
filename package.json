@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/prerender.mjs",
+    "postinstall": "node scripts/ensure-chrome.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },
