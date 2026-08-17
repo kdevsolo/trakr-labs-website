@@ -23,4 +23,12 @@ export const agencyProjects = [
     href: 'https://www.impactisglobal.com/home',
     client: 'Impactis',
   },
+  {
+    tags: ['healthtech', 'ABA practice management', 'AI documentation'],
+    title: 'Therapz',
+    description:
+      'One-stop ABA practice management software covering scheduling, billing, clinical data, AI documentation, credentialing, and operations for therapy practices.',
+    href: 'https://therapz.com/',
+    client: 'Therapz',
+  },
 ]

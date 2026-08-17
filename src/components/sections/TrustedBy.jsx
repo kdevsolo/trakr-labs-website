@@ -6,7 +6,7 @@ export default function TrustedBy() {
   return (
     <section id="trusted" className="relative border-y border-white/10 py-10">
       <p className="text-center text-xs font-semibold tracking-[0.2em] text-zinc-400 uppercase">
-        Trusted by teams across fintech and social impact
+        Trusted by teams across fintech, social impact, and healthtech
       </p>
       <div className="relative mt-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]">
         <div className="flex w-max animate-marquee items-center gap-14">

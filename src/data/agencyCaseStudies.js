@@ -32,4 +32,15 @@ export const agencyCaseStudies = [
       'Delivered a platform experience that guides scholarship givers, schools, and students through evaluation, funding, and distribution flows with clarity and trust.',
     impact: ['Global platform serving scholarship givers, schools, and students', 'Production launch on impactisglobal.com'],
   },
+  {
+    company: 'Therapz',
+    domain: 'Healthtech · ABA Practice Management',
+    client: 'Therapz',
+    href: 'https://therapz.com/',
+    challenge:
+      'ABA practices needed a single platform for scheduling, billing, clinical data, credentialing, and AI documentation — without the operational overhead of stitching multiple tools together.',
+    solution:
+      'Designed and shipped a production practice-management product covering authorization-aware scheduling, insurance workflows, AI session notes, and back-office operations in one experience.',
+    impact: ['Full ABA operations suite live on therapz.com', 'AI documentation built into clinical data collection'],
+  },
 ]

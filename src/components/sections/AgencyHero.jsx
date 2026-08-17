@@ -29,9 +29,9 @@ export default function AgencyHero() {
 
   const stats = useMemo(
     () => [
-      { value: '3+', label: 'Products shipped to production' },
+      { value: '4+', label: 'Products shipped to production' },
       { value: '14 days', label: 'Average concept sprint' },
-      { value: '2', label: 'Industries served, fintech and edtech' },
+      { value: '3', label: 'Industries served, fintech, edtech, and healthtech' },
     ],
     [],
   )
